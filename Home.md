@@ -16,6 +16,8 @@ This mod also has a flexible API that other mods can use to add more information
 Features:
 * By default you need to craft the probe to be able to see the information (unless you disable this requirement in the config)
 * The probe works while it is in your off hand or normal hand
+* Show RF information if the block supports RF
+* Show inventory contents for chests or other inventories (only when sneaking)
 * Using the /topcfg command you can (client side) reconfigure the position as well as the look of the probe information tooltip
 * You can also change settings in the theoneprobe.cfg file
 * An API is provided so that mods can add their own information for the probe
