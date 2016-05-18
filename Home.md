@@ -12,6 +12,7 @@ This mod is very configurable so you can disable all the features mentioned abov
 
 This mod also has a flexible API that other mods can use to add more information. Deep Resonance will use this mod to show information about the crystals and liquids. RFTools will also have support for this mod. The API can be found here: https://github.com/McJty/TheOneProbe/tree/master/src/main/java/mcjty/theoneprobe/api
 
+Download: http://mods.curse.com/mc-mods/minecraft/245211-the-one-probe#t1:other-downloads
 
 Features:
 * By default you need to craft the probe to be able to see the information (unless you disable this requirement in the config)
