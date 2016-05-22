@@ -14,14 +14,22 @@ This mod also has a flexible API that other mods can use to add more information
 
 
 > repositories {
+
 >     maven { // TOP
+
 >         name 'tterrag maven'
+
 >         url "http://maven.tterrag.com/"
+
 >     }
+
 > }
 
+
 > dependencies {
+
 >     deobfCompile "mcjty.theoneprobe:TheOneProbe:1.9.4-0.0.1beta3-1"
+
 > }
 
 Download: http://mods.curse.com/mc-mods/minecraft/245211-the-one-probe#t1:other-downloads
