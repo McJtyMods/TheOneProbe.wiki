@@ -10,7 +10,20 @@ The purpose of this mod is to show on-screen information about the block you are
 
 This mod is very configurable so you can disable all the features mentioned above if they do not fit your playing style or modpack.
 
-This mod also has a flexible API that other mods can use to add more information. Deep Resonance will use this mod to show information about the crystals and liquids. RFTools will also have support for this mod. The API can be found here: https://github.com/McJty/TheOneProbe/tree/master/src/main/java/mcjty/theoneprobe/api
+This mod also has a flexible API that other mods can use to add more information. Deep Resonance will use this mod to show information about the crystals and liquids. RFTools will also have support for this mod. The API can be found here: https://github.com/McJty/TheOneProbe/tree/master/src/main/java/mcjty/theoneprobe/api but you can also get it from maven by adding this to your build.gradle:
+
+`
+repositories {
+    maven { // TOP
+        name 'tterrag maven'
+        url "http://maven.tterrag.com/"
+    }
+}
+
+dependencies {
+    deobfCompile "mcjty.theoneprobe:TheOneProbe:1.9.4-0.0.1beta3-1"
+}
+`
 
 Download: http://mods.curse.com/mc-mods/minecraft/245211-the-one-probe#t1:other-downloads
 
