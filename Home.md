@@ -30,7 +30,7 @@ This mod also has a flexible API that other mods can use to add more information
 
 > dependencies {
 
->     deobfCompile "mcjty.theoneprobe:TheOneProbe:1.9.4-1.0.4-14"
+>     deobfCompile "mcjty.theoneprobe:TheOneProbe:1.9.4-1.0.6-17"
 
 > }
 
