@@ -55,3 +55,21 @@ Features:
     * Extended: used when sneaking. Show extra information
     * Admin: only shown when the creative probe is in your hand
 
+
+## Maven
+
+>    maven { // TOP
+
+>        name 'tterrag maven'
+
+>        url "https://maven.tterrag.com/"
+
+>    }
+
+>    dependencies {
+
+>            deobfCompile "mcjty.theoneprobe:TheOneProbe-${top_version}"
+
+>
+
+
